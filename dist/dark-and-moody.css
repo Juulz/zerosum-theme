@@ -19,7 +19,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.2";
+  content: "CSS 12.21.26.3";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -384,13 +384,20 @@ button[class*=type-header] > span[class*=tabular-nums][class*=text-destructive] 
 }
 
 @media (hover: hover) {
-  ul[aria-label="Favorite categories"] > li {
+  ul[aria-label="Favorite categories"] > li,
+  ul[aria-label="Custom categories"] > li {
     transition: background-color 150ms;
   }
-  ul[aria-label="Favorite categories"] > li:hover {
+  ul[aria-label="Favorite categories"] > li:hover,
+  ul[aria-label="Custom categories"] > li:hover {
     background-color: hsl(26, 12%, 26%);
   }
-  ul[aria-label="Favorite categories"] button {
+  ul[aria-label="Favorite categories"] > li:hover div[data-budget-category-id],
+  ul[aria-label="Custom categories"] > li:hover div[data-budget-category-id] {
+    background-color: hsl(26, 12%, 26%) !important;
+  }
+  ul[aria-label="Favorite categories"] button,
+  ul[aria-label="Custom categories"] button {
     cursor: pointer;
   }
 }

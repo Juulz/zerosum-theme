@@ -1,7 +1,7 @@
 // ============================================
 // VERSION MARKER — ZeroSum Custom CSS by Juulz
 // ============================================
-$css-version: "12.21.26.2";
+$css-version: "12.21.26.3";
 
 // Colors come from a theme file (themes/*.scss); this file uses only variables.
 // Magic CSS quirks and override tricks: see NOTES.md.
@@ -568,12 +568,17 @@ div[data-testid*="-side"] a#{$sidebar-button} span[class*="tabular-nums"][class*
 }
 
 @media (hover: hover) {
-  ul[aria-label="Favorite categories"] {
+  ul[aria-label="Favorite categories"],
+  ul[aria-label="Custom categories"] {
     > li {
       transition: background-color 150ms;
       &:hover {
         background-color: $transaction-card-hover;
       }
+    }
+    // The row inside carries data-budget-category-id, so the table-row background covers the li
+    > li:hover div[data-budget-category-id] {
+      background-color: $transaction-card-hover !important;
     }
     button {
       cursor: pointer;
