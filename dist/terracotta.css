@@ -19,7 +19,7 @@
 }
 
 body::after {
-  content: "CSS 11.24.26.24";
+  content: "CSS 12.21.26.9";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -177,6 +177,16 @@ span[class*="text-sidebar-foreground/40"] {
 }
 
 div.bg-wash-strong:has(button[aria-label=Undo]) .mantine-ActionIcon-root:not([data-disabled]):hover, div.bg-wash-strong:has(button[aria-label=Undo]) .mantine-ActionIcon-root[aria-expanded=true] {
+  background-color: hsl(55, 15%, 75%) !important;
+}
+
+[data-sidebar=group-label] a:hover,
+.mantine-ActionIcon-root[aria-label="Add account"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Organize accounts"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Hide amounts"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Show amounts"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Customize sidebar"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[data-slot=sidebar-trigger]:not([data-disabled]):hover {
   background-color: hsl(55, 15%, 75%) !important;
 }
 
@@ -384,13 +394,20 @@ button[class*=type-header] > span[class*=tabular-nums][class*=text-destructive] 
 }
 
 @media (hover: hover) {
-  ul[aria-label="Favorite categories"] > li {
+  ul[aria-label="Favorite categories"] > li,
+  ul[aria-label="Custom categories"] > li {
     transition: background-color 150ms;
   }
-  ul[aria-label="Favorite categories"] > li:hover {
+  ul[aria-label="Favorite categories"] > li:hover,
+  ul[aria-label="Custom categories"] > li:hover {
     background-color: hsl(44, 45%, 88%);
   }
-  ul[aria-label="Favorite categories"] button {
+  ul[aria-label="Favorite categories"] > li:hover div[data-budget-category-id],
+  ul[aria-label="Custom categories"] > li:hover div[data-budget-category-id] {
+    background-color: hsl(44, 45%, 88%) !important;
+  }
+  ul[aria-label="Favorite categories"] button,
+  ul[aria-label="Custom categories"] button {
     cursor: pointer;
   }
 }
@@ -415,9 +432,23 @@ button[class*=type-header] > span[class*=tabular-nums][class*=text-destructive] 
   color: var(--primary) !important;
 }
 
+/* Current-month day numbers except today: sidebar account balance size and weight */
+[data-testid=calendar-grid] > button:not([aria-current=date]):not(.text-muted-foreground) svg[role=img] text {
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+}
+
+/* Ring around those day numbers, in the number's color */
+[data-testid=calendar-grid] > button:not([aria-current=date]):not(.text-muted-foreground) span[aria-hidden=true]:has(> svg[role=img]) {
+  border-radius: 9999px !important;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--primary) 25%, transparent) !important;
+}
+
 /* Day-of-week header row (Sun–Sat) above the grid */
 [data-testid=calendar-main] .grid.grid-cols-7:not([data-testid=calendar-grid]) > div {
   color: var(--primary) !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
 }
 
 /* "Matches bank" status: the only account subtitle with a positive check icon */
