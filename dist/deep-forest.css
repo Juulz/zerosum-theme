@@ -37,7 +37,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.3";
+  content: "CSS 12.21.26.4";
   position: fixed;
   bottom: 4px;
   left: 50px;
