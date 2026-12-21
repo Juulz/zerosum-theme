@@ -1,7 +1,7 @@
 // ============================================
 // VERSION MARKER — ZeroSum Custom CSS by Juulz
 // ============================================
-$css-version: "11.24.26.24";
+$css-version: "12.21.26.1";
 
 // Colors come from a theme file (themes/*.scss); this file uses only variables.
 // Magic CSS quirks and override tricks: see NOTES.md.
@@ -604,6 +604,12 @@ div[data-testid*="-side"] a#{$sidebar-button} span[class*="tabular-nums"][class*
    and other-month days stay muted, so both keep the site's color. */
 [data-testid="calendar-grid"] > button:not([aria-current="date"]):not(.text-muted-foreground) svg[role="img"] {
   color: var(--primary) !important;
+}
+
+/* Current-month day numbers (today included): sidebar account balance size and weight */
+[data-testid="calendar-grid"] > button:not(.text-muted-foreground) svg[role="img"] text {
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
 }
 
 /* Day-of-week header row (Sun–Sat) above the grid */

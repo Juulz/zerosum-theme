@@ -40,7 +40,7 @@
 }
 
 body::after {
-  content: "CSS 11.24.26.24";
+  content: "CSS 12.21.26.1";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -444,9 +444,17 @@ button[class*=type-header] > span[class*=tabular-nums][class*=text-destructive] 
   color: var(--primary) !important;
 }
 
+/* Current-month day numbers (today included): sidebar account balance size and weight */
+[data-testid=calendar-grid] > button:not(.text-muted-foreground) svg[role=img] text {
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
+}
+
 /* Day-of-week header row (Sun–Sat) above the grid */
 [data-testid=calendar-main] .grid.grid-cols-7:not([data-testid=calendar-grid]) > div {
   color: var(--primary) !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
 }
 
 /* "Matches bank" status: the only account subtitle with a positive check icon */
