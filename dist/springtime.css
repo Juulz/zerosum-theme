@@ -19,7 +19,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.13";
+  content: "CSS 12.21.26.14";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -52,6 +52,10 @@ div.sticky[class*=top-0][class*=bg-background][class*=hidden][class*="md:flex"] 
   border-bottom-width: 0px !important;
   outline: none !important;
   box-shadow: none !important;
+}
+
+span[aria-live=polite][class*=decoration-primary-strong] {
+  text-decoration-color: transparent !important;
 }
 
 .mantine-SegmentedControl-control[data-active=true] {
