@@ -29,7 +29,8 @@ $group-header-bg:                       #1a1b20; // neutral (0.00) Ready to Assi
 $group-header-bg-hover:                 #2a2b30;
 $group-header-text:                     #d9e2ec;
 $group-header-name:                     var(--muted-foreground); // group names; the version badge keeps $group-header-text
-$group-header-amount:                   #5db7fb; // group totals, as the neutral banner amount; null keeps $group-header-name
+$group-header-amount:                   #63a6ff; // group totals; null keeps $group-header-name
+$group-header-name-hover:               var(--subtle-hover); // group name hover highlight; null keeps the site's underline
 $table-bg:                              #333333;
 $table-hover:                           #404040;
 $table-selected:                        #2d3843;
