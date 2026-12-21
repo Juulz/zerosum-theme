@@ -1,7 +1,7 @@
 // ============================================
 // VERSION MARKER — ZeroSum Custom CSS by Juulz
 // ============================================
-$css-version: "12.21.26.4";
+$css-version: "12.21.26.5";
 
 // Colors come from a theme file (themes/*.scss); this file uses only variables.
 // Magic CSS quirks and override tricks: see NOTES.md.
@@ -261,6 +261,17 @@ span[class*="text-sidebar-foreground/40"] {
   &:not([data-disabled]):hover, &[aria-expanded="true"] {
     background-color: $primary-button-bg-hover !important;
   }
+}
+
+// "Accounts" group heading link, and the sidebar's subtle icon buttons
+[data-sidebar="group-label"] a:hover,
+.mantine-ActionIcon-root[aria-label="Add account"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Organize accounts"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Hide amounts"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Show amounts"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Customize sidebar"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[data-slot="sidebar-trigger"]:not([data-disabled]):hover {
+  background-color: $primary-button-bg-hover !important;
 }
 
 // ==========================================

@@ -19,7 +19,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.4";
+  content: "CSS 12.21.26.5";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -177,6 +177,16 @@ span[class*="text-sidebar-foreground/40"] {
 }
 
 div.bg-wash-strong:has(button[aria-label=Undo]) .mantine-ActionIcon-root:not([data-disabled]):hover, div.bg-wash-strong:has(button[aria-label=Undo]) .mantine-ActionIcon-root[aria-expanded=true] {
+  background-color: hsl(55, 15%, 75%) !important;
+}
+
+[data-sidebar=group-label] a:hover,
+.mantine-ActionIcon-root[aria-label="Add account"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Organize accounts"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Hide amounts"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Show amounts"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[aria-label="Customize sidebar"]:not([data-disabled]):hover,
+.mantine-ActionIcon-root[data-slot=sidebar-trigger]:not([data-disabled]):hover {
   background-color: hsl(55, 15%, 75%) !important;
 }
 
