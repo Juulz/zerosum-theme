@@ -26,9 +26,9 @@ $toggle-button-notpressed-text-hover:   #e8ecf0;
 $category-header-bg:                    #243b53;
 $category-header-text:                  #bbe1f6;
 $group-header-bg:                       #434343;
-$group-header-bg-hover:                 #494949;
+$group-header-bg-hover:                 #2a2b30; // same as $group-header-name-hover
 $group-header-text:                     #d9e2ec;
-$group-header-name:                     var(--muted-foreground); // group names; the version badge keeps $group-header-text
+$group-header-name:                     color-mix(in oklab, var(--muted-foreground) 70%, var(--foreground)); // group names; the version badge keeps $group-header-text
 $group-header-amount:                   #63a6ff; // group totals; null keeps $group-header-name
 $group-header-name-hover:               #2a2b30; // group name hover highlight; null keeps the site's underline
 $group-header-name-hover-text:          #ffffff; // group name and its buttons' text on hover
