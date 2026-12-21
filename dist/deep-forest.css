@@ -37,7 +37,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.1";
+  content: "CSS 12.21.26.2";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -441,8 +441,8 @@ button[class*=type-header] > span[class*=tabular-nums][class*=text-destructive] 
   color: var(--primary) !important;
 }
 
-/* Current-month day numbers (today included): sidebar account balance size and weight */
-[data-testid=calendar-grid] > button:not(.text-muted-foreground) svg[role=img] text {
+/* Current-month day numbers except today: sidebar account balance size and weight */
+[data-testid=calendar-grid] > button:not([aria-current=date]):not(.text-muted-foreground) svg[role=img] text {
   font-size: 13.5px !important;
   font-weight: 600 !important;
 }
