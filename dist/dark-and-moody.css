@@ -19,7 +19,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.7";
+  content: "CSS 12.21.26.8";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -441,7 +441,7 @@ button[class*=type-header] > span[class*=tabular-nums][class*=text-destructive] 
 /* Ring around those day numbers, in the number's color */
 [data-testid=calendar-grid] > button:not([aria-current=date]):not(.text-muted-foreground) span[aria-hidden=true]:has(> svg[role=img]) {
   border-radius: 9999px !important;
-  box-shadow: 0 0 0 1px var(--primary) !important;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--primary) 50%, transparent) !important;
 }
 
 /* Day-of-week header row (Sun–Sat) above the grid */
