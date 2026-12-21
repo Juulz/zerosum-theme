@@ -40,7 +40,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.9";
+  content: "CSS 12.21.26.10";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -242,18 +242,21 @@ div[role=table][aria-label="Budget categories"] div[role=row][class*=sticky][cla
 }
 
 div[role=row].bg-budget-group, div[role=row].bg-budget-group * {
-  color: #d9e2ec !important;
+  color: var(--muted-foreground) !important;
 }
 div[role=row].bg-budget-group {
-  background-color: #434343 !important;
-  background: #434343 !important;
+  background-color: #1d352a !important;
+  background: #1d352a !important;
 }
 div[role=row].bg-budget-group:hover {
-  background-color: #4d4d4d !important;
-  background: #4d4d4d !important;
+  background-color: #244236 !important;
+  background: #244236 !important;
 }
 div[role=row].bg-budget-group.sticky, div[role=row].bg-budget-group.sticky * {
   color: color-mix(in oklab, var(--sidebar-foreground) 62%, transparent) !important;
+}
+div[role=row].bg-budget-group [class*=tabular-nums], div[role=row].bg-budget-group [class*=tabular-nums] * {
+  color: #1affc2 !important;
 }
 
 div[role=row]:not(.bg-budget-group):not([class*=bg-budget-group]), div[data-budget-category-id]:not(.bg-budget-group):not([class*=bg-budget-group]), [class*=virtuoso-item-list] > div:not(.bg-budget-group):not([class*=bg-budget-group]), .mantine-Table-tr:not(.bg-budget-group):not([class*=bg-budget-group]) {

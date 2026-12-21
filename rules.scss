@@ -1,7 +1,7 @@
 // ============================================
 // VERSION MARKER — ZeroSum Custom CSS by Juulz
 // ============================================
-$css-version: "12.21.26.9";
+$css-version: "12.21.26.10";
 
 // Colors come from a theme file (themes/*.scss); this file uses only variables.
 // Magic CSS quirks and override tricks: see NOTES.md.
@@ -320,7 +320,7 @@ div[role="table"][aria-label="Budget categories"] div[role="row"][class*="sticky
 
 // Guarantees your Category Group Headers keep their distinct deep tint and text color
 #{$budget-group-row} {
-  &, * { color: $group-header-text !important; }
+  &, * { color: $group-header-name !important; }
   background-color: $group-header-bg !important;
   background: $group-header-bg !important;
   &:hover {
@@ -329,6 +329,11 @@ div[role="table"][aria-label="Budget categories"] div[role="row"][class*="sticky
   }
   &.sticky {
     &, * { color: color-mix(in oklab, var(--sidebar-foreground) 62%, transparent) !important; }
+  }
+  @if $group-header-amount != null {
+    [class*="tabular-nums"], [class*="tabular-nums"] * {
+      color: $group-header-amount !important;
+    }
   }
 }
 

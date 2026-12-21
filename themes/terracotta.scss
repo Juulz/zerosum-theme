@@ -27,6 +27,8 @@ $category-header-text:                  hsl(54, 41%, 15%);
 $group-header-bg:                       $sidebar-bg;
 $group-header-bg-hover:                 hsl(44, 45%, 78%);
 $group-header-text:                     hsl(17, 41%, 30%);
+$group-header-name:                     $group-header-text; // group names; the version badge keeps $group-header-text
+$group-header-amount:                   null; // group totals; null keeps $group-header-name
 $table-bg:                              hsl(16, 37%, 92%);
 $table-hover:                           hsl(15, 45%, 85%);
 $table-selected:                        hsl(45, 75%, 93%);
