@@ -1,7 +1,7 @@
 // ============================================
 // VERSION MARKER — ZeroSum Custom CSS by Juulz
 // ============================================
-$css-version: "12.21.26.12";
+$css-version: "12.21.26.13";
 
 // Colors come from a theme file (themes/*.scss); this file uses only variables.
 // Magic CSS quirks and override tricks: see NOTES.md.
@@ -345,7 +345,7 @@ div[role="table"][aria-label="Budget categories"] div[role="row"][class*="sticky
       &:hover {
         text-decoration: none !important;
         background-color: $group-header-name-hover !important;
-        color: var(--foreground) !important;
+        color: var(--primary-foreground) !important;
       }
     }
   }

@@ -40,7 +40,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.12";
+  content: "CSS 12.21.26.13";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -266,7 +266,7 @@ div[role=row].bg-budget-group button[aria-label^="Edit group"] {
 div[role=row].bg-budget-group button[aria-label^="Edit group"]:hover {
   text-decoration: none !important;
   background-color: var(--subtle-hover) !important;
-  color: var(--foreground) !important;
+  color: var(--primary-foreground) !important;
 }
 
 div[role=row]:not(.bg-budget-group):not([class*=bg-budget-group]), div[data-budget-category-id]:not(.bg-budget-group):not([class*=bg-budget-group]), [class*=virtuoso-item-list] > div:not(.bg-budget-group):not([class*=bg-budget-group]), .mantine-Table-tr:not(.bg-budget-group):not([class*=bg-budget-group]) {
