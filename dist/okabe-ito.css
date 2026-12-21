@@ -40,7 +40,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.17";
+  content: "CSS 12.21.26.18";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -260,7 +260,7 @@ div[role=row].bg-budget-group.sticky, div[role=row].bg-budget-group.sticky * {
   color: color-mix(in oklab, var(--sidebar-foreground) 62%, transparent) !important;
 }
 div[role=row].bg-budget-group [class*=tabular-nums], div[role=row].bg-budget-group [class*=tabular-nums] * {
-  color: #63a6ff !important;
+  color: #6cb5e0 !important;
 }
 div[role=row].bg-budget-group button[aria-label^="Edit group"] {
   border-radius: var(--mantine-radius-md) !important;
