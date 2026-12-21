@@ -609,6 +609,8 @@ div[data-testid*="-side"] a#{$sidebar-button} span[class*="tabular-nums"][class*
 /* Day-of-week header row (Sun–Sat) above the grid */
 [data-testid="calendar-main"] .grid.grid-cols-7:not([data-testid="calendar-grid"]) > div {
   color: var(--primary) !important;
+  font-size: 13.5px !important;
+  font-weight: 600 !important;
 }
 
 // ==========================================
