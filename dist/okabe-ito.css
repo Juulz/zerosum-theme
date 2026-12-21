@@ -40,7 +40,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.15";
+  content: "CSS 12.21.26.16";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -249,12 +249,12 @@ div[role=row].bg-budget-group, div[role=row].bg-budget-group * {
   color: var(--muted-foreground) !important;
 }
 div[role=row].bg-budget-group {
-  background-color: #1a1b20 !important;
-  background: #1a1b20 !important;
+  background-color: #434343 !important;
+  background: #434343 !important;
 }
 div[role=row].bg-budget-group:hover {
-  background-color: #202126 !important;
-  background: #202126 !important;
+  background-color: #494949 !important;
+  background: #494949 !important;
 }
 div[role=row].bg-budget-group.sticky, div[role=row].bg-budget-group.sticky * {
   color: color-mix(in oklab, var(--sidebar-foreground) 62%, transparent) !important;
