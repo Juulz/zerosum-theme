@@ -40,7 +40,7 @@
 }
 
 body::after {
-  content: "CSS 12.21.26.14";
+  content: "CSS 12.21.26.15";
   position: fixed;
   bottom: 4px;
   left: 50px;
@@ -246,18 +246,37 @@ div[role=table][aria-label="Budget categories"] div[role=row][class*=sticky][cla
 }
 
 div[role=row].bg-budget-group, div[role=row].bg-budget-group * {
-  color: #d9e2ec !important;
+  color: var(--muted-foreground) !important;
 }
 div[role=row].bg-budget-group {
   background-color: #1a1b20 !important;
   background: #1a1b20 !important;
 }
 div[role=row].bg-budget-group:hover {
-  background-color: #2a2b30 !important;
-  background: #2a2b30 !important;
+  background-color: #202126 !important;
+  background: #202126 !important;
 }
 div[role=row].bg-budget-group.sticky, div[role=row].bg-budget-group.sticky * {
   color: color-mix(in oklab, var(--sidebar-foreground) 62%, transparent) !important;
+}
+div[role=row].bg-budget-group [class*=tabular-nums], div[role=row].bg-budget-group [class*=tabular-nums] * {
+  color: #63a6ff !important;
+}
+div[role=row].bg-budget-group button[aria-label^="Edit group"] {
+  border-radius: var(--mantine-radius-md) !important;
+  padding: 0.125rem 0.375rem !important;
+  margin-left: -0.375rem !important;
+}
+div[role=row].bg-budget-group button[aria-label^="Edit group"]:hover {
+  text-decoration: none !important;
+  background-color: #2a2b30 !important;
+  color: #ffffff !important;
+}
+div[role=row].bg-budget-group .mantine-ActionIcon-root:not([data-disabled]):hover {
+  background-color: #2a2b30 !important;
+}
+div[role=row].bg-budget-group .mantine-ActionIcon-root:not([data-disabled]):hover, div[role=row].bg-budget-group .mantine-ActionIcon-root:not([data-disabled]):hover * {
+  color: #ffffff !important;
 }
 
 div[role=row]:not(.bg-budget-group):not([class*=bg-budget-group]), div[data-budget-category-id]:not(.bg-budget-group):not([class*=bg-budget-group]), [class*=virtuoso-item-list] > div:not(.bg-budget-group):not([class*=bg-budget-group]), .mantine-Table-tr:not(.bg-budget-group):not([class*=bg-budget-group]) {

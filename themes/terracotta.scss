@@ -30,6 +30,7 @@ $group-header-text:                     hsl(17, 41%, 30%);
 $group-header-name:                     $group-header-text; // group names; the version badge keeps $group-header-text
 $group-header-amount:                   null; // group totals; null keeps $group-header-name
 $group-header-name-hover:               null; // group name hover highlight; null keeps the site's underline
+$group-header-name-hover-text:          null; // group name and its buttons' text on hover
 $table-bg:                              hsl(16, 37%, 92%);
 $table-hover:                           hsl(15, 45%, 85%);
 $table-selected:                        hsl(45, 75%, 93%);
